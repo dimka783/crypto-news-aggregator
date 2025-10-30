@@ -1,0 +1,6 @@
+feedparser
+requests
+python-dateutil
+pydantic
+python-dotenv
+pandas
